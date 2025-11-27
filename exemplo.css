@@ -1,0 +1,24 @@
+section{
+    background-color: blue;
+}
+
+.sessao1{
+    background-color: blueviolet;
+    width: 300px;
+    height: 200px;
+    margin-left: 100px;
+    margin-top: 100px;
+    margin-bottom: 30px;
+    margin-right: 40px;
+    padding-left: 50px;
+}
+
+.sessao2{
+    background-color: blueviolet;
+    width: 300px;
+    height: 200px;
+}
+
+.pai{
+    display: flex;
+}
